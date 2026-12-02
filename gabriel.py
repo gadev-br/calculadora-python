@@ -17,8 +17,6 @@ while True:
     if opçao == '1':
         resultado = numero1 + numero2
 
-        resultado  = numero1 - numero2
-
     elif opçao == '3':
         resultado = numero1 * numero2
     elif opçao == '4':
